@@ -1,3 +1,4 @@
 Welcome to the veganwiki wiki!
 
-[[Mobile-App-Wishlist]]
+* [[Web-Wishlist]]
+* [[Mobile-App-Wishlist]]
